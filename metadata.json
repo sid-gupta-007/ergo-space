@@ -1,0 +1,5 @@
+{
+  "name": "ErgoSpace",
+  "description": "An AI-powered workspace analyzer that provides detailed ergonomic and spatial optimization reports based on uploaded images.",
+  "requestFramePermissions": []
+}
